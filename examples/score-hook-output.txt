@@ -1,0 +1,2 @@
+GET /api/v1/score-hook?hook=POV%3A+your+skincare+routine+is+missing+this+one+step&product=Vitamin+C+Serum -> HTTP 200
+{"score":1.58,"verdict":"strong","probabilities":{"0":0.10194941259491828,"1":0.35405589833358747,"2":0.40336471718753664,"3":0.1406299718839576},"engine":"gemini-decision-1","latencyMs":207}
