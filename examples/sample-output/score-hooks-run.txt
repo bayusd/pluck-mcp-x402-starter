@@ -1,0 +1,6 @@
+1.62  strong    Stop buying bitter matcha
+0.93  average   POV: your 3pm slump finally ends
+1.45  average   I tried the viral serum for 30 days
+1.82  strong    Nobody talks about this skincare mistake
+
+Winner: {"hook":"Nobody talks about this skincare mistake","score":1.82,"verdict":"strong","latencyMs":284}

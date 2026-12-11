@@ -1,0 +1,26 @@
+Pluck MCP exposes 25 tools:
+- extract_url_markdown: Extract clean Markdown, title, headings, price, links, and JSON-LD types from any public U
+- detect_store_tech_stack: Detect ecommerce platform (Shopify/WooCommerce/Webflow), payment rails, TikTok/Meta pixels
+- classify_buyer_intent: Classify a shopper comment or DM into buying intent (ready_to_buy, price_objection, shippi
+- audit_seo_geo_meta: Audit any public URL for Technical SEO + AI/GEO Readiness (0-100 score, JSON-LD, OpenGraph
+- verify_email: Verify any email address via RFC syntax, live DNS MX lookup, disposable/role checks, and e
+- inspect_domain_intel: Inspect any public domain for DNS A/MX/NS, SPF/DMARC email auth, DNS provider, and live HT
+- inspect_github_repo: Fetch public GitHub repository stars, forks, license, topics, latest release, and README e
+- web_search: Search the live web and return clean deduplicated titles, canonical URLs, domains, and sni
+- get_weather_forecast: Get live current weather conditions and up to 7 days of typed daily forecast for any city 
+- extract_reddit_thread: Extract any public Reddit thread post and top 15 comments into clean structured JSON.
+- extract_shopify_product: Extract deterministic structured title, price, currency, variants, stock, images, and fact
+- check_tiktok_compliance: Screen a TikTok Shop or UGC script for banned medical, before/after, income, counterfeit, 
+- score_tiktok_hook: Evaluate a single 3-second TikTok Shop opening hook (5-220 chars) on scroll-stop power, cu
+- generate_tiktok_script: Generate 3 viral opening hooks and a timed 30-second shot-by-shot TikTok Shop UGC script.
+- generate_objection_replies: Generate 3 English and 2 French grounded live-host replies that resolve a specific shopper
+- audit_product_url: Scrape any public Shopify or store URL into a TikTok Shop CRO audit, missing trust signals
+- ask_product_host: Ask a live Pluck AI shopping host a shopper question strictly grounded in the product drop
+- batch_verify_emails: Batch verify up to 50 email addresses in parallel (live DNS MX, RFC 7505 Null MX, disposab
+- batch_extract_urls: Batch extract up to 12 public URLs in parallel into clean Markdown, title, price, and JSON
+- full_store_audit: All-in-one Ecommerce & TikTok Growth Dossier: scrape, tech stack, SEO/GEO audit, CRO block
+- tiktok_campaign_pack: Complete 7-Day TikTok Shop Launch Kit: grounded host pack, Jev-ranked hooks, compliance ch
+- enrich_company: Zero-LLM B2B Company & Storefront Enrichment: DNS/MX/SPF/DMARC, tech stack & ad pixels, ve
+- batch_enrich_companies: Batch Zero-LLM B2B Company & Storefront Enrichment for up to 10 company domains in paralle
+- scan_store_compliance: Scan a live Shopify or ecommerce store against 18 TikTok Shop US policy rules (with DSHEA 
+- list_live_drops: List active interactive AI shopping drops on Pluck.

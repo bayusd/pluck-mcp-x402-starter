@@ -1,11 +1,50 @@
 # Pluck MCP + x402 Ecommerce / TikTok Shop Agent Starter
 
 A clean, runnable, dependency-free starter for building agents on
-[Pluck](https://plucklive.com) — 16 pay-per-call ecommerce & TikTok Shop APIs
+[Pluck](https://plucklive.com) — pay-per-call ecommerce & TikTok Shop APIs
 over x402 v2 (Base USDC) and Tempo MPP, plus an official Streamable HTTP MCP
-server. API catalogue and integration docs: https://plucklive.com/agents
+server (25 tools, registry `com.plucklive/pluck`). API catalogue and
+integration docs: https://plucklive.com/agents
 
 Built as an open-source example for a Pluck Taskmarket bounty.
+
+## Use Pluck from your agent (MCP)
+
+One-line install in Claude Code:
+
+```bash
+claude mcp add --transport http pluck https://plucklive.com/api/mcp
+```
+
+Or paste into Claude Desktop / Cursor / Codex MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "pluck": {
+      "url": "https://plucklive.com/api/mcp"
+    }
+  }
+}
+```
+
+## Node.js quickstart (zero dependencies)
+
+```bash
+npm run demo          # score-hook + url-markdown + seo-meta-audit, live
+npm run demo:hooks    # rank 4 TikTok hooks, print the winner
+npm run demo:store    # domain-intel + read-only x402 402-challenge inspection
+npm run mcp:tools     # list all 25 MCP tools over plain JSON-RPC
+npm test              # offline unit tests
+```
+
+`src/pluck.mjs` is a tiny client (`callV1`, `mintFreeKey`,
+`inspectX402Challenge`, `listMcpTools`). It never pays automatically:
+`inspectX402Challenge()` only reads a 402 challenge (network, asset, amount,
+pay-to) so you can verify before wiring your own x402 signer. Real live
+outputs captured 2026-12-12 are in `examples/sample-output/`.
+
+## Python quickstart (standard library only)
 
 ## What this starter does
 

@@ -1,0 +1,13 @@
+=== Pluck starter demo (live) ===
+GET /api/v1/score-hook?hook=Stop+scrolling%2C+this+matcha+foam+took+3+seconds&product=Uji+Matcha -> HTTP 200
+{"score":1.9,"verdict":"strong","probabilities":{"0":0.060810004484027604,"1":0.23349482204889804,"2":0.449790709143299,"3":0.2559044643237754},"engine":"gemini-decision-1","latencyMs":170}
+GET /api/v1/email-verify?email=hello%40plucklive.com -> HTTP 200
+{"email":"hello@plucklive.com","validSyntax":true,"deliverableLikely":true,"domain":"plucklive.com","mxFound":true,"nullMx":false,"mxRecords":["mail.plucklive.com"],"disposable":false,"freeProvider":false,"roleAccount":true,"emailProvider":"Custom / Self-Hosted","score":90,"verdict":"deliverable_role","latencyMs":2}
+GET /api/x402/shopify-extract -> HTTP 402
+x402Version=2 scheme=exact network=eip155:8453 amount=5000 asset=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 payTo=0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228
+Tempo MPP alternative present in WWW-Authenticate (method="tempo")
+Next step for a paying agent: sign the exact-scheme payment for the amount above, retry with the payment header, receive HTTP 200.
+MCP initialize -> HTTP 200
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2024-11-05","capabilities":{"tools":{"listChanged":false}},"serverInfo":{"name":"pluck-mcp","version":"1.6.0"}}}
+MCP tools/call -> HTTP 200
+{"jsonrpc":"2.0","id":3,"result":{"content":[{"type":"text","text":"{\"email\":\"hello@plucklive.com\",\"validSyntax\":true,\"deliverableLikely\":true,\"domain\":\"plucklive.com\",\"mxFound\":true,\"nullMx\":false,\"mxRecords\":[\"mail.plucklive.com\"],\"disposable\":false,\"freeProvider\":false,\"roleAccount\":true,\"emailProvider\":\"Custom / Self-Hosted\",\"score\":90,\"verdict\":\"deliverable_role\",\"latencyMs\":25,\"x402Endpoint\":\"https://plucklive.com/api/x402/email-verify\"}"}]}}
